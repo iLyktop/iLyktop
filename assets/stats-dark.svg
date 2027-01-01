@@ -98,17 +98,17 @@
 
       <rect x="196" y="0" width="184" height="54" rx="12" fill="#0F172A" fill-opacity="0.52" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
       <circle cx="214" cy="27" r="5" fill="#38BDF8"/>
-      <text x="230" y="25" class="metric-val">85</text>
+      <text x="230" y="25" class="metric-val">88</text>
       <text x="230" y="42" class="metric-lbl">近一年提交 (Commits)</text>
 
       <rect x="0" y="64" width="184" height="54" rx="12" fill="#0F172A" fill-opacity="0.52" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
       <circle cx="18" cy="91" r="5" fill="#A855F7"/>
-      <text x="34" y="89" class="metric-val">9</text>
+      <text x="34" y="89" class="metric-val">10</text>
       <text x="34" y="106" class="metric-lbl">原创公开项目</text>
 
       <rect x="196" y="64" width="184" height="54" rx="12" fill="#0F172A" fill-opacity="0.52" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
       <circle cx="214" cy="91" r="5" fill="#2DD4BF"/>
-      <text x="230" y="89" class="metric-val">100</text>
+      <text x="230" y="89" class="metric-val">104</text>
       <text x="230" y="106" class="metric-lbl">年度活跃贡献</text>
     </g>
 
@@ -123,40 +123,40 @@
     <!-- Stacked Liquid Progress Bar -->
     <rect x="484" y="74" width="376" height="12" rx="6" fill="#1E293B"/>
     <g clip-path="url(#barClipD)">
-      <rect x="484.00" y="74" width="121.07" height="12" fill="#A97BFF"/><rect x="605.07" y="74" width="114.30" height="12" fill="#F05138"/><rect x="719.38" y="74" width="36.47" height="12" fill="#4F5D95"/><rect x="755.85" y="74" width="27.82" height="12" fill="#f1e05a"/><rect x="783.67" y="74" width="18.05" height="12" fill="#7355dd"/><rect x="801.72" y="74" width="58.28" height="12" fill="#94A3B8"/>
+      <rect x="484.00" y="74" width="125.21" height="12" fill="#F05138"/><rect x="609.21" y="74" width="116.18" height="12" fill="#A97BFF"/><rect x="725.39" y="74" width="34.97" height="12" fill="#4F5D95"/><rect x="760.36" y="74" width="26.70" height="12" fill="#f1e05a"/><rect x="787.06" y="74" width="17.30" height="12" fill="#7355dd"/><rect x="804.35" y="74" width="55.65" height="12" fill="#94A3B8"/>
     </g>
 
     <!-- 2x3 Language Legend -->
     
     <g transform="translate(486, 116)">
-      <circle cx="5" cy="-4" r="5" fill="#A97BFF"/>
-      <text x="17" y="0" class="lang-name">Kotlin</text>
-      <text x="172" y="0" text-anchor="end" class="lang-pct">32.2%</text>
-    </g>
-    <g transform="translate(686, 116)">
       <circle cx="5" cy="-4" r="5" fill="#F05138"/>
       <text x="17" y="0" class="lang-name">Swift</text>
-      <text x="172" y="0" text-anchor="end" class="lang-pct">30.4%</text>
+      <text x="172" y="0" text-anchor="end" class="lang-pct">33.3%</text>
+    </g>
+    <g transform="translate(686, 116)">
+      <circle cx="5" cy="-4" r="5" fill="#A97BFF"/>
+      <text x="17" y="0" class="lang-name">Kotlin</text>
+      <text x="172" y="0" text-anchor="end" class="lang-pct">30.9%</text>
     </g>
     <g transform="translate(486, 144)">
       <circle cx="5" cy="-4" r="5" fill="#4F5D95"/>
       <text x="17" y="0" class="lang-name">PHP</text>
-      <text x="172" y="0" text-anchor="end" class="lang-pct">9.7%</text>
+      <text x="172" y="0" text-anchor="end" class="lang-pct">9.3%</text>
     </g>
     <g transform="translate(686, 144)">
       <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
       <text x="17" y="0" class="lang-name">JavaScript</text>
-      <text x="172" y="0" text-anchor="end" class="lang-pct">7.4%</text>
+      <text x="172" y="0" text-anchor="end" class="lang-pct">7.1%</text>
     </g>
     <g transform="translate(486, 172)">
       <circle cx="5" cy="-4" r="5" fill="#7355dd"/>
       <text x="17" y="0" class="lang-name">C#</text>
-      <text x="172" y="0" text-anchor="end" class="lang-pct">4.8%</text>
+      <text x="172" y="0" text-anchor="end" class="lang-pct">4.6%</text>
     </g>
     <g transform="translate(686, 172)">
       <circle cx="5" cy="-4" r="5" fill="#94A3B8"/>
       <text x="17" y="0" class="lang-name">Others</text>
-      <text x="172" y="0" text-anchor="end" class="lang-pct">15.5%</text>
+      <text x="172" y="0" text-anchor="end" class="lang-pct">14.8%</text>
     </g>
 
     <text x="484" y="200" class="foot-note">Auto-updated via GitHub Actions · 2027-01-01 UTC</text>

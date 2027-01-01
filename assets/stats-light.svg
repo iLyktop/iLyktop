@@ -1,0 +1,164 @@
+<svg width="900" height="232" viewBox="0 0 900 232" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="iLyktop GitHub Stats &amp; Top Languages">
+  <defs>
+    <linearGradient id="sBgL" x1="0" y1="0" x2="900" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F7FF"/>
+      <stop offset="50%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <radialGradient id="sOrb1L" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sOrb2L" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sOrb3L" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sCardL" x1="0" y1="0" x2="0" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0.68"/>
+    </linearGradient>
+    <linearGradient id="sBorderL" x1="0" y1="0" x2="900" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="32%" stop-color="#38BDF8" stop-opacity="0.40"/>
+      <stop offset="68%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.40"/>
+    </linearGradient>
+    <filter id="softShadowL" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <clipPath id="sOuterClipL">
+      <rect width="900" height="232" rx="20"/>
+    </clipPath>
+    <clipPath id="barClipL">
+      <rect x="484" y="74" width="376" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .panel-title {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      fill: #0F172A;
+      letter-spacing: 0.2px;
+    }
+    .metric-val {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+      font-size: 21px;
+      font-weight: 800;
+      fill: #0F172A;
+    }
+    .metric-lbl {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      font-size: 11.5px;
+      font-weight: 500;
+      fill: #64748B;
+    }
+    .lang-name {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      fill: #334155;
+    }
+    .lang-pct {
+      font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 500;
+      fill: #64748B;
+    }
+    .foot-note {
+      font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      fill: #64748B;
+    }
+  </style>
+
+  <g clip-path="url(#sOuterClipL)">
+    <rect width="900" height="232" fill="url(#sBgL)"/>
+    <circle cx="140" cy="40" r="170" fill="url(#sOrb1L)"/>
+    <circle cx="760" cy="60" r="185" fill="url(#sOrb2L)"/>
+    <circle cx="450" cy="215" r="160" fill="url(#sOrb3L)"/>
+
+    <!-- Left Panel: GitHub Overview -->
+    <g filter="url(#softShadowL)">
+      <rect x="18" y="18" width="422" height="196" rx="16" fill="url(#sCardL)" stroke="url(#sBorderL)" stroke-width="1.15"/>
+    </g>
+    <text x="40" y="48" class="panel-title">📊 GitHub 数据概览</text>
+
+    <!-- 2x2 Bento Metric Tiles -->
+    <g transform="translate(38, 64)">
+      <rect x="0" y="0" width="184" height="54" rx="12" fill="#FFFFFF" fill-opacity="0.78" stroke="#CBD5E1" stroke-opacity="0.85" stroke-width="1"/>
+      <circle cx="18" cy="27" r="5" fill="#F59E0B"/>
+      <text x="34" y="25" class="metric-val">4</text>
+      <text x="34" y="42" class="metric-lbl">Stars 获得</text>
+
+      <rect x="196" y="0" width="184" height="54" rx="12" fill="#FFFFFF" fill-opacity="0.78" stroke="#CBD5E1" stroke-opacity="0.85" stroke-width="1"/>
+      <circle cx="214" cy="27" r="5" fill="#38BDF8"/>
+      <text x="230" y="25" class="metric-val">85</text>
+      <text x="230" y="42" class="metric-lbl">近一年提交 (Commits)</text>
+
+      <rect x="0" y="64" width="184" height="54" rx="12" fill="#FFFFFF" fill-opacity="0.78" stroke="#CBD5E1" stroke-opacity="0.85" stroke-width="1"/>
+      <circle cx="18" cy="91" r="5" fill="#A855F7"/>
+      <text x="34" y="89" class="metric-val">9</text>
+      <text x="34" y="106" class="metric-lbl">原创公开项目</text>
+
+      <rect x="196" y="64" width="184" height="54" rx="12" fill="#FFFFFF" fill-opacity="0.78" stroke="#CBD5E1" stroke-opacity="0.85" stroke-width="1"/>
+      <circle cx="214" cy="91" r="5" fill="#2DD4BF"/>
+      <text x="230" y="89" class="metric-val">100</text>
+      <text x="230" y="106" class="metric-lbl">年度活跃贡献</text>
+    </g>
+
+    <text x="40" y="200" class="foot-note">Since 2025 · PRs: 3 · Followers: 0</text>
+
+    <!-- Right Panel: Top Languages -->
+    <g filter="url(#softShadowL)">
+      <rect x="460" y="18" width="422" height="196" rx="16" fill="url(#sCardL)" stroke="url(#sBorderL)" stroke-width="1.15"/>
+    </g>
+    <text x="484" y="48" class="panel-title">💻 常用编程语言分布</text>
+
+    <!-- Stacked Liquid Progress Bar -->
+    <rect x="484" y="74" width="376" height="12" rx="6" fill="#E2E8F0"/>
+    <g clip-path="url(#barClipL)">
+      <rect x="484.00" y="74" width="121.07" height="12" fill="#A97BFF"/><rect x="605.07" y="74" width="114.30" height="12" fill="#F05138"/><rect x="719.38" y="74" width="36.47" height="12" fill="#4F5D95"/><rect x="755.85" y="74" width="27.82" height="12" fill="#f1e05a"/><rect x="783.67" y="74" width="18.05" height="12" fill="#7355dd"/><rect x="801.72" y="74" width="58.28" height="12" fill="#94A3B8"/>
+    </g>
+
+    <!-- 2x3 Language Legend -->
+    
+    <g transform="translate(486, 116)">
+      <circle cx="5" cy="-4" r="5" fill="#A97BFF"/>
+      <text x="17" y="0" class="lang-name">Kotlin</text>
+      <text x="172" y="0" text-anchor="end" class="lang-pct">32.2%</text>
+    </g>
+    <g transform="translate(686, 116)">
+      <circle cx="5" cy="-4" r="5" fill="#F05138"/>
+      <text x="17" y="0" class="lang-name">Swift</text>
+      <text x="172" y="0" text-anchor="end" class="lang-pct">30.4%</text>
+    </g>
+    <g transform="translate(486, 144)">
+      <circle cx="5" cy="-4" r="5" fill="#4F5D95"/>
+      <text x="17" y="0" class="lang-name">PHP</text>
+      <text x="172" y="0" text-anchor="end" class="lang-pct">9.7%</text>
+    </g>
+    <g transform="translate(686, 144)">
+      <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
+      <text x="17" y="0" class="lang-name">JavaScript</text>
+      <text x="172" y="0" text-anchor="end" class="lang-pct">7.4%</text>
+    </g>
+    <g transform="translate(486, 172)">
+      <circle cx="5" cy="-4" r="5" fill="#7355dd"/>
+      <text x="17" y="0" class="lang-name">C#</text>
+      <text x="172" y="0" text-anchor="end" class="lang-pct">4.8%</text>
+    </g>
+    <g transform="translate(686, 172)">
+      <circle cx="5" cy="-4" r="5" fill="#94A3B8"/>
+      <text x="17" y="0" class="lang-name">Others</text>
+      <text x="172" y="0" text-anchor="end" class="lang-pct">15.5%</text>
+    </g>
+
+    <text x="484" y="200" class="foot-note">Auto-updated via GitHub Actions · 2027-01-01 UTC</text>
+  </g>
+</svg>
